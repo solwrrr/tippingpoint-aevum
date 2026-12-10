@@ -1,0 +1,23 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+contracts/lib/
+
+# Build outputs
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+web/.next/
+web/out/
+agent/dist/
+
+# Local pledge store (runtime demo data)
+web/.tippingpoint-pledges.json
+
+# OS / IDE
+.DS_Store
+*.log
