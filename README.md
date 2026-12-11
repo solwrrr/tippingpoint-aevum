@@ -71,8 +71,9 @@ Traditional crypto crowdfunding forces backers to lock stablecoins into an escro
 ### Deployment Record (Update After Running `make deploy-aevum`)
 
 - **TippingPoint Contract:** `0x47E09186df0DaAA604c9C7d472D1B18C2aE5b4f1` ([View on Aevum Explorer](https://explorer-test.qday.info))
-- **Deployed Commit:** `<paste git commit hash>`
+- **Deployed Commit:** `f9dd046`
 - **Sample Settlement Tx:** `0x69a4efba48df5bdc88a6a11742eec7fe88ffd8c9484e1300c71bc8442274acb1`
+- **Website:** `https://tippingpoint-aevum.vercel.app/`
 
 > *Note: QDay Aevum explorer contract verification is currently disabled upstream; full source code and exact commit hash are provided in this repository.*
 
